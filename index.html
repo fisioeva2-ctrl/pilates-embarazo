@@ -167,7 +167,7 @@ p,.ac{text-wrap:pretty}.gr{font-size:clamp(48px,17.2vw,82px);margin:3vh 0 6px}
 #fn{margin:26px 0 12px}#fn input{display:block;width:100%;height:68px;padding:0 20px;border:2px solid transparent;border-radius:20px;background:#fff;box-shadow:var(--sombra);font:700 24px/1.2 Texto,system-ui,sans-serif;letter-spacing:-.03em;color:var(--tinta);-webkit-user-select:text;user-select:text;-webkit-appearance:none;appearance:none}
 #fn input::placeholder{color:var(--suave);opacity:.6;font-weight:500}#fn input:focus{outline:0;border-color:var(--color)}
 #hola,#que,#te,#fin,#dq{overflow-wrap:anywhere}#dq{text-align:center}
-/* portada: la figura, un poco a la derecha para dejar sitio al texto. En azul, también las miniaturas */
+#fn input:not(:focus){border-color:#9DBB93}[data-color=azul] #fn input:not(:focus){border-color:#93AFC4}/* portada: la figura, un poco a la derecha para dejar sitio al texto. En azul, también las miniaturas */
 .esc>div{left:5%}
 #clase .cartel{padding-bottom:12px;margin-bottom:12px}#clase .cartel .gr{margin-top:4px!important}#clase .cartel .cab{min-height:40px}#clase .fila{margin-bottom:6px}#clase .nt{margin-top:4px!important}
 /* ---------- tamaños de pantalla ---------- */
@@ -223,7 +223,7 @@ body{background:radial-gradient(90% 80% at 50% 40%,var(--fondo),var(--claro));di
 <section class="v" id="nombre" aria-label="Tu nombre">
 <header class="cartel"><div class="cab"><button class="r" data-ir="portada" aria-label="Volver"><svg><use href="#s-at"/></svg></button></div>
 <h2 class="ti" style="margin-top:12px"><label for="nom">¿Cómo te llamas?</label></h2><p class="ac" style="font-size:29px">y empezamos juntas</p></header>
-<div id="fn"><input id="nom" type="text" maxlength="20" autocomplete="given-name" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Tu nombre"></div>
+<div id="fn"><input id="nom" type="text" maxlength="20" autocomplete="given-name" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Escribe aquí tu nombre"></div>
 <p class="nt">Se guarda solo en este dispositivo. No se envía a nadie.</p>
 <div class="pie"><button class="b" id="sigo">Seguir</button><button class="q" id="sin" style="margin-top:8px">Prefiero no decirlo</button></div>
 </section>
@@ -278,8 +278,8 @@ body{background:radial-gradient(90% 80% at 50% 40%,var(--fondo),var(--claro));di
 <header class="cartel"><div class="cab"><button class="r" id="cambiar" aria-label="Cambiar respuestas"><svg><use href="#s-at"/></svg></button><button data-ir="final" style="min-height:44px">No enviar</button></div>
 <h2 class="pal gr">¡Gracias!</h2><p class="ac" style="font-size:25px">tu mensaje ya está escrito</p></header>
 <p class="msj" id="msj"></p>
-<p>Se abre el chat de Eva en Instagram y solo tienes que darle a enviar. Te contesta ella.</p>
-<div class="pie"><a class="b ig" id="enviar">Enviárselo a Eva</a><p class="nt" style="text-align:center;margin-top:12px">¿No aparece escrito? Pégalo, ya está copiado.</p></div>
+<p>Se abre el chat de Eva en Instagram. Dale a enviar y te contesta ella.</p>
+<div class="pie"><a class="b ig" id="enviar">Enviárselo a Eva</a><p class="nt" style="text-align:center;margin-top:12px">Si el chat sale vacío, mantén pulsado y dale a Pegar.</p></div>
 </section>
 <section class="v" id="final" aria-label="Contraportada">
 <header class="cartel"><div class="cab"><span></span><a class="globo" href="https://www.instagram.com/manojil.fisio/" target="_blank" rel="noopener" style="padding-left:14px">@manojil.fisio</a></div>
@@ -307,7 +307,7 @@ id: 'cuello', nombre: 'Suelta el cuello', acento: 'para quitarle peso a los homb
 partes: lados('cuello'), vista: {az: -20, el: 8, c: [0, .455, 0], alto: 1.14, ancho: 1.1}, tiempo: '40 segundos por lado', cambio: 12, piernas: 'piernas_cuello',
 objetivos: ['Soltar la tensión del cuello', 'Bajar los hombros de las orejas', 'Ayudar a que la pelvis se abra, un lado cada vez, con las piernas en Z'],
 pasos: [['Siéntate en Z', 'Una pierna doblada delante y la otra hacia atrás. Si te hundes, pon un cojín debajo.'], ['Apoya la mano', 'Pásala por encima de la cabeza. Solo pesa, no tira.'], ['Suelta', 'Al soltar el aire, deja caer la oreja hacia el hombro.'], ['Cambia de lado', 'Las piernas también cambian: llévalas hacia el otro lado.']],
-trimestres: [['En el suelo, a tu ritmo', 'Siéntate como estés más cómoda. Si hay náuseas, muévete más despacio o quita la mano de la cabeza.'], ['Con la pelvis más alta', 'Un cojín debajo del culete deja más sitio a la barriga y la espalda se cansa menos.'], ['Mejor en una silla', 'Los dos pies en el suelo y la espalda apoyada si te apetece. El ejercicio es el mismo.']],
+trimestres: [['En el suelo, a tu ritmo', 'Siéntate como estés más cómoda. Si hay náuseas, muévete más despacio o quita la mano de la cabeza.'], ['Con la pelvis más alta', 'Un cojín debajo de los isquiones, bajo la cadera, deja más sitio a la barriga y la espalda se cansa menos.'], ['Mejor en una silla', 'Los dos pies en el suelo y la espalda apoyada si te apetece. El ejercicio es el mismo.']],
 ojo: 'Si te mareas o notas hormigueo en el brazo, para y cuéntamelo. Si en Z te duele el pubis o la pelvis, hazlo en una silla.',
 dudas: [['¿Cuánto tengo que bajar la cabeza?', 'Hasta que notes que estira, y ya. Más abajo no es mejor.'], ['¿Y si me cruje el cuello?', 'Si no duele, no suele tener importancia. Si duele, para y cuéntamelo.']],
 frases: {intro: ['Siéntate en Z', 'Crece hacia arriba y apoya la mano en la cabeza.'], suelta: ['Suelta por la boca', 'Deja caer la oreja hacia el hombro. La mano solo pesa.'], vuelve: ['Coge aire', 'y vuelve al centro.']}
@@ -327,7 +327,7 @@ id: 'espalda', nombre: 'Alarga la espalda', acento: 'para descargar la zona lumb
 partes: [{n: 'Alarga la espalda', figura: 'espalda'}], ritmo: [6.1, 2.3, 4.1, 40 / 3 - 12.5], vista: {az: 62, el: 9, c: [0, .33, .06], alto: 1.05, ancho: 1.36}, tiempo: '40 segundos',
 objetivos: ['Descargar la zona lumbar', 'Alargar la espalda entera', 'Quitarle peso a la barriga un rato'],
 pasos: [['A cuatro patas', 'Manos un poco por delante de los hombros y rodillas bajo la cadera.'], ['Haz sitio', 'Abre las rodillas para que quepa la barriga.'], ['Ve hacia atrás', 'Suelta el aire y lleva la cadera hacia los talones. Las manos no se mueven.']],
-trimestres: [['Completa, a tu ritmo', 'Rodillas a la anchura de la cadera o algo más. Baja hasta donde te guste.'], ['Rodillas más abiertas', 'Ábrelas lo que pida la barriga. Un cojín entre el culete y los talones ayuda.'], ['Rodillas más abiertas', 'Ábrelas lo que pida la barriga. Un cojín entre el culete y los talones ayuda.']],
+trimestres: [['Completa, a tu ritmo', 'Rodillas a la anchura de la cadera o algo más. Baja hasta donde te guste.'], ['Rodillas más abiertas', 'Ábrelas lo que pida la barriga. Un cojín entre los isquiones y los talones ayuda.'], ['Rodillas más abiertas', 'Ábrelas lo que pida la barriga. Un cojín entre los isquiones y los talones ayuda.']],
 ojo: 'Si tienes acidez o te mareas con la cabeza abajo, para y vuelve a subir despacio.',
 dudas: [['Me molestan las muñecas, ¿qué hago?', 'Apoya los puños o los antebrazos.'], ['¿Tengo que tocar los talones?', 'No. Baja hasta donde la barriga y las rodillas estén cómodas.']],
 frases: {intro: ['A cuatro patas', 'Abre las rodillas para que quepa la barriga.'], suelta: ['Suelta por la boca', 'Activa suelo pélvico y transverso, y lleva la cadera a los talones.'], vuelve: ['Coge aire', 'y vuelve hacia delante.']}
@@ -611,8 +611,8 @@ $('hola').textContent = n ? `Hola, ${n}` : '¿En qué trimestre'; $('que').textC
 $('te').textContent = n ? `${n}, ¿cómo te has quedado?` : '¿cómo te has quedado?'; $('fin').textContent = n ? `escríbeme lo que quieras, ${n}` : 'escríbeme lo que quieras';
 $('otra-persona').hidden = !n; $('otra-persona').textContent = 'Cambiar nombre';
 }
-$('entra').onclick = () => ir(nombre ? 'antes' : 'nombre');
-$('sigo').onclick = () => { $('nom').blur(); scrollTo(0, 0); llama($('nom').value, true); ir('antes'); };
+$('entra').onclick = () => ir('nombre');   // se pregunta siempre; si ya lo dijo, sale escrito
+$('sigo').onclick = () => { if (!limpia($('nom').value)) { $('nom').focus(); return; } $('nom').blur(); scrollTo(0, 0); llama($('nom').value, true); ir('antes'); };
 $('nom').onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('sigo').click(); } };
 $('sin').onclick = () => { $('nom').blur(); scrollTo(0, 0); llama('', true); ir('antes'); };
 $('otra-persona').onclick = () => ir('nombre');
@@ -622,9 +622,9 @@ let turno = 0;                              // ejercicio que toca; se avanza en 
 const fila = (e, i, c = '') => `<div class="t fila ${c}"><i>${i + 1}</i><img src="${e.mini}" alt=""><span><b>${e.nombre}</b><small>${e.zona}</small></span>${ico('si')}</div>`;
 function lista() { $('lista').innerHTML = EJERCICIOS.map((e, i) => fila(e, i, i < turno ? 'h' : i === turno && turno ? 'ya' : '')).join(''); $('arranca').textContent = turno ? `Seguir por el ${turno + 1}` : 'Empezar la clase'; }
 $('arranca').onclick = () => ficha(EJERCICIOS[turno]);
-/* ---------- mensajes a Instagram: el texto va en el enlace y, por si acaso, copiado ---------- */
+/* ---------- mensajes a Instagram: el texto va en el enlace, en una sola línea, y aparece escrito en el chat ---------- */
 const chat = m => `https://ig.me/m/${EVA.usuaria}?text=${encodeURIComponent(m)}`;
-function mensaje(a, m) { a.dataset.msj = m; a.href = chat(m); a.target = '_blank'; a.rel = 'noopener'; }
+function mensaje(a, m) { m = m.replace(/\n+/g, ' '); a.dataset.msj = m; a.href = chat(m); a.target = '_blank'; a.rel = 'noopener'; }
 function copia(s) {
 const t = document.createElement('textarea'); t.value = s; t.readOnly = true; t.style.cssText = 'position:fixed;top:0;opacity:0;font-size:16px'; document.body.append(t); t.select(); t.setSelectionRange(0, s.length);
 let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} t.remove(); if (!ok && navigator.clipboard) navigator.clipboard.writeText(s).catch(() => {});
@@ -704,7 +704,7 @@ $('fa').insertAdjacentHTML('beforeend', `<p class="ojo">${e.ojo}</p>`);
 F.insertAdjacentHTML('beforeend', '<div class="cartel juntas" id="juntas"><h2 class="pal">Ahora<br>juntas</h2><p class="ac">yo te guío con la voz</p><p class="pon">Sube el volumen y deja el móvil donde lo veas.</p></div>'); $('juntas').append(EMPEZAR); EMPEZAR.hidden = false;
 F.querySelectorAll('.cam button').forEach((b, n) => b.onclick = () => { if (fijo === n && !quieta) return repite(); fijo = n; marcado(n); clearTimeout(vuelve); if (!quieta) vuelve = setTimeout(() => { if ($('ficha').classList.contains('on') && E === e) repite(); }, 8000); const k = n, v = ahora >= .99 ? 1 : 0;
 lleva(k ? 1 : ALTA(parte), 1500, q => ({lado: 1, brillo: k ? Math.max(0, q * 2 - 1) : v * Math.max(0, 1 - q * 2)})); });
-mensaje(F.querySelector('.ig'), `Hola, Eva. Tengo una duda con el ejercicio «${e.nombre}»: `);
+mensaje(F.querySelector('.ig'), `Hola, Eva. Tengo una duda con el ejercicio ${e.nombre}: `);
 EMPEZAR.textContent = `Empezar, ${tiempo}`; F.scrollTop = 0; ir('ficha'); avisos();
 if (dos) e.partes.forEach((p, k) => { const b = document.createElement('button'); b.textContent = p.n; b.setAttribute('aria-selected', !k); b.onclick = () => { [...$('mov').children].forEach((x, i) => x.setAttribute('aria-selected', i === k)); cancelAnimationFrame(bucle); muestra(k); }; $('mov').append(b); });
 }
